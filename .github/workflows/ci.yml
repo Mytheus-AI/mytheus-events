@@ -21,7 +21,7 @@ jobs:
       - uses: astral-sh/setup-uv@v3
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22.24.0"
       # The TypeScript round-trip test imports `avsc`; without this the job fails on a missing package.
       - run: npm ci
       - run: make ci
